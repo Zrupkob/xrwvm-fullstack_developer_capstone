@@ -56,6 +56,7 @@ def post_review(data_dict):
     except Exception as e:
         print(f"Network exception occurred: {e}")
 
+
 # Search cars
 def searchcars_request(endpoint, **kwargs):
     params = ""
