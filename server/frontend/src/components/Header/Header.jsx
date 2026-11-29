@@ -53,7 +53,7 @@ if ( curr_user !== null &&  curr_user !== "") {
                     <a class="nav-link" style={{fontSize: "larger", color:"white"}} href="/about">About Us</a>
                   </li>
                   <li class="nav-item">
-                    <a class="nav-link" style={{fontSize: "larger", color:"white"}} href="/contact">Contact Us</a>
+                    <a class="nav-link" style={{fontSize: "larger", color:"white"}} href="/contactus">Contact Us</a>
                   </li>
                 </ul>
                 <span class="navbar-text">
